@@ -1,0 +1,12 @@
+#include <stdio.h>
+int main(int argc, char const *argv[])
+{int x =0;
+    if(x==0){
+        printf("true, ");
+    }
+    else if (x= 10)
+    printf("false, ");
+    printf("%d",x);
+    return 0;
+    
+}
