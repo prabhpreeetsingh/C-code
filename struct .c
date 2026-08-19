@@ -1,20 +1,23 @@
-#include <iostream>
-using namespace std;
+#include <stdio.h>
+typedef struct{
+char name[50];
+int age;
+}Person;
 
-int factorial(int n) {
-    if (n == 0 || n == 1)
-        return 1;
-    
-    return n * factorial(n - 1);
-}
+int main()
+{
+    Person p1 = {"Alice",25};
+    Person *ptr = &p1;      //pointer to structure
 
-int main() {
-    int n;
+    // Two ways to access members via pointer:
+    // 1. dereference then dot
+    printf("Name: %s\n", (*ptr).name);
+    printf("Age: %d\n", (*ptr).age);
 
-    cout << "Enter a number: ";
-    cin >> n;
+    // 2. Arrow operator(preffered)
+    printf("Name: %s\n", ptr->name);
+    printf("Age: %d\n", ptr->age);
 
-    cout << "Factorial = " << factorial(n);
 
     return 0;
 }
